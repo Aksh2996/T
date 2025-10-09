@@ -22,7 +22,7 @@ def test_11():
         for k in range(1, sh.max_column + 1):
             if (sh.cell(row=j, column=k).value) == "Orange":
                 dic["row"] = j
-    sh.cell(row=dic["row"], column=dic["col"]).value = "NA"
+    sh.cell(row=dic["row"], column=dic["col"]).value = "NAA"
     bo.save(path)
     dr.find_element(By.ID, "fileinput").send_keys(path)
     time.sleep(5)
